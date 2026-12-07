@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toolbox/card_border.dart';
 
 /// A self-contained [Container] with rounded corners and a solid color

@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The edge of the card along which [CardBorder] draws its accent stripe.
 enum CardBorderSide { top, right, bottom, left }

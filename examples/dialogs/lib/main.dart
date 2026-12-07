@@ -2,7 +2,7 @@
 // backgound color
 // blur effect if not dimmissable
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:toolbox/toolbox.dart'; // here is the barrel export
 
 void main() {
